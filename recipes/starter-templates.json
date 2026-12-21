@@ -1,0 +1,126 @@
+{
+  "pack": "TableSieve Starter Selector Blueprints",
+  "version": "1.0.0",
+  "updated_at": "2026-12-21",
+  "note": "Use only on public pages you are authorized to access and comply with site terms.",
+  "templates": [
+    {
+      "id": "generic-html-table",
+      "name": "Standard HTML Data Table",
+      "category": "Generic",
+      "container": "table",
+      "rowSelector": "tbody tr",
+      "columns": [
+        { "name": "auto", "selector": "th, td", "mode": "text_and_link" }
+      ]
+    },
+    {
+      "id": "hacker-news-frontpage",
+      "name": "Public News Feed Items",
+      "category": "Directories",
+      "container": "table.itemlist",
+      "rowSelector": "tr.athing",
+      "columns": [
+        { "name": "rank", "selector": ".rank" },
+        { "name": "title", "selector": ".titleline > a" },
+        { "name": "url", "selector": ".titleline > a", "attr": "href" }
+      ]
+    },
+    {
+      "id": "github-repo-search",
+      "name": "Public Repository Listings",
+      "category": "Developer",
+      "container": "[data-testid='results-list']",
+      "rowSelector": "[data-testid='results-list'] > div",
+      "columns": [
+        { "name": "repo", "selector": "h3 a" },
+        { "name": "description", "selector": "p" },
+        { "name": "url", "selector": "h3 a", "attr": "href" }
+      ]
+    },
+    {
+      "id": "saas-directory-grid",
+      "name": "SaaS Product Directory Cards",
+      "category": "Research",
+      "container": "main section, .grid",
+      "rowSelector": "article, .card",
+      "columns": [
+        { "name": "name", "selector": "h2, h3" },
+        { "name": "summary", "selector": "p" },
+        { "name": "link", "selector": "a", "attr": "href" }
+      ]
+    },
+    {
+      "id": "ecommerce-catalog-grid",
+      "name": "Public Storefront Product Grid",
+      "category": "E-Commerce",
+      "container": ".product-grid, [role='list']",
+      "rowSelector": ".product-card, [role='listitem']",
+      "columns": [
+        { "name": "title", "selector": "h2, h3, .product-title" },
+        { "name": "price", "selector": ".price, [data-price]" },
+        { "name": "url", "selector": "a", "attr": "href" }
+      ]
+    },
+    {
+      "id": "job-board-list",
+      "name": "Public Job Board Listings",
+      "category": "Recruiting",
+      "container": ".jobs-list, main ul",
+      "rowSelector": ".job-card, li",
+      "columns": [
+        { "name": "role", "selector": "h2, h3, a" },
+        { "name": "company", "selector": ".company" },
+        { "name": "location", "selector": ".location" }
+      ]
+    },
+    {
+      "id": "pricing-matrix-table",
+      "name": "SaaS Pricing Comparison Table",
+      "category": "Competitive Intel",
+      "container": ".pricing-grid, table",
+      "rowSelector": ".pricing-tier, tbody tr",
+      "columns": [
+        { "name": "tier", "selector": "h2, h3, th" },
+        { "name": "price", "selector": ".price, td:nth-child(2)" },
+        { "name": "notes", "selector": "ul, td:nth-child(3)" }
+      ]
+    },
+    {
+      "id": "conference-speakers",
+      "name": "Event Speaker Directory",
+      "category": "Events",
+      "container": ".speakers, .grid",
+      "rowSelector": ".speaker-card, article",
+      "columns": [
+        { "name": "speaker", "selector": "h3, .name" },
+        { "name": "title", "selector": ".role, .title" },
+        { "name": "company", "selector": ".company, .org" }
+      ]
+    },
+    {
+      "id": "changelog-releases",
+      "name": "Public Changelog Entries",
+      "category": "Product Ops",
+      "container": "main",
+      "rowSelector": "article, .release-item",
+      "columns": [
+        { "name": "version", "selector": "h2, h3, .version" },
+        { "name": "date", "selector": "time, .date" },
+        { "name": "summary", "selector": "p" }
+      ]
+    },
+    {
+      "id": "public-review-list",
+      "name": "Public Feedback & Review Cards",
+      "category": "Research",
+      "container": ".reviews-list, section",
+      "rowSelector": ".review-card, article",
+      "columns": [
+        { "name": "author", "selector": ".author, strong" },
+        { "name": "rating", "selector": "[aria-label*='star'], .rating" },
+        { "name": "body", "selector": "p" }
+      ]
+    }
+  ]
+}
