@@ -2,6 +2,8 @@
 
 Public, zero-private-data JSON selector recipes for **[TableSieve](https://tablesieve-web.pages.dev/?utm_source=github&utm_campaign=recipes_repo)** — a free, 100% local-first Chrome extension for turning web lists into Excel (`.xlsx`), enriching linked detail pages, and tracking price or listing changes via local Snapshot Diff.
 
+- **Install from Chrome Web Store:** https://chromewebstore.google.com/detail/haihaaiomlaljnbajnnllipfhfeledpi
+- **Install from Microsoft Edge Add-ons:** https://microsoftedge.microsoft.com/addons/detail/nmfpcgkfkabmpgajiengigajoidhgdie
 - **Try the 30s no-install demo:** https://tablesieve-web.pages.dev/playground?mode=demo&utm_source=github&utm_campaign=recipes_repo
 - **Browse web Recipe Vault:** https://tablesieve-web.pages.dev/recipes?utm_source=github&utm_campaign=recipes_repo
 - **Compare workflows:**
